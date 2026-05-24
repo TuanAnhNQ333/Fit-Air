@@ -1,0 +1,14 @@
+node_modules
+.next
+dist
+coverage
+.turbo
+.DS_Store
+
+*.env1
+node_modules/
+.env
+*.env
+
+
+
